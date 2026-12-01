@@ -1,0 +1,64 @@
+/* Tema de las páginas internas: espacio de trabajo oscuro con la tipografía y los acentos del estilo editorial. Solo cambia la apariencia. */
+@font-face{font-family:Inter;src:url(fuentes/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fuentes/Inter-SemiBold.woff2) format("woff2");font-weight:500 600;font-display:swap}
+@font-face{font-family:Inter;src:url(fuentes/Inter-Bold.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:Lora;src:url(fuentes/Lora-Variable.ttf) format("truetype");font-weight:400 700;font-display:swap}
+:root{--bg:#15181d;--panel:#1c2026;--panel2:#242930;--stroke:#343a43;--text:#f1eee8;--muted:#aeb2b9;--cyan:#e2b15c;--cyan2:#b8862f;--blue:#9dbbe0;--amber:#e2b15c;--ok:#9fd3b0;--bad:#f0a191;--serif:Lora,Georgia,serif}
+body{background:var(--bg)!important;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important}
+h1,h2,.hero h1,.brand-title{font-family:var(--serif)!important;font-weight:600!important;letter-spacing:-.01em!important}
+h1 em,.hero h1 em,h1 span{color:var(--cyan)!important;font-style:italic!important}
+a{color:var(--blue)}
+.eyebrow{color:var(--cyan)!important;letter-spacing:.08em!important}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible,.sfx-knob:focus-visible{outline-color:var(--blue)!important}
+/* Marca y encabezado */
+.mark,.logo .mark{background:transparent!important;border:1px solid var(--stroke);color:var(--cyan)!important;box-shadow:none!important;border-radius:6px}
+.topbar,.topline{border-bottom:1px solid var(--stroke)!important}
+.logo{font-family:var(--serif);letter-spacing:0!important}
+/* Paneles y tarjetas: planos, sin degradados */
+.panel,.card{background:var(--panel)!important;border-color:var(--stroke)!important;box-shadow:none!important}
+.banner,.insight,.callout,.feedback,.feedback.info{background:#20252c!important;border-color:var(--stroke)!important}
+.callout.amber,.stage-tag{background:#2c2519!important;color:var(--amber)!important;border-color:#5a4521!important}
+.chip{background:var(--panel2)!important;border-color:var(--stroke)!important}
+.step{background:var(--panel)!important;border-color:var(--stroke)!important}
+.step[aria-current]:not([aria-current=false]){background:#2c2519!important;border-color:var(--amber)!important;color:var(--text)!important}
+.progress>div{background:var(--amber)!important}
+/* Botones: principal claro como en las páginas de entrada */
+.btn{background:var(--panel2)!important;border-color:#4a515c!important;color:var(--text)!important;border-radius:6px!important;transition:background .15s,transform .1s}
+.btn:hover{background:#2d333b!important}.btn:active{transform:scale(.98)}
+.btn.primary{background:#f1eee8!important;border-color:#f1eee8!important;color:#15181d!important;font-weight:650;box-shadow:none!important}
+.btn.primary:hover{background:#fff!important}
+.btn.warn{background:#2c2519!important;border-color:#5a4521!important;color:#f3dcb0!important}
+/* Selecciones */
+.choice.chosen,.choice[aria-pressed=true],.mood[aria-pressed=true],.scenario[aria-pressed=true],.sound[aria-pressed=true],.btn[aria-pressed=true],.preset[aria-pressed=true]{background:#2c2519!important;border-color:var(--amber)!important}
+.feedback.good,.feedback.ok,.choice.good{background:#1d2b23!important}
+.feedback.bad,.feedback.no,.choice.badc{background:#2e2120!important}
+/* Perillas y ondas */
+.sfx-knob-progress{stroke:var(--amber)}.sfx-knob-track{stroke:#343a43}.sfx-knob-face{fill:#242930;stroke:#4a515c}.sfx-knob-pointer path{stroke:#f1eee8}.sfx-knob:hover .sfx-knob-face,.sfx-knob.is-dragging .sfx-knob-face{fill:#2d333b;stroke:var(--amber)}
+.sfx-knob-pointer{transition:transform .06s linear}
+.sfx-wave svg,.waveopt svg{color:var(--amber)}.sfx-wave[aria-pressed=true]{border-color:var(--amber);background:#2c2519;box-shadow:inset 0 0 0 1px var(--amber)}
+.sfx-home a,.sfx-subtitle,.sfx-resource summary{color:var(--blue)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Sala virtual: bloque del plugin */
+.plugin{background:#111418!important}
+.view{background:#181b20!important}
+.knob{background:var(--panel)!important}.knob .lbl{color:var(--amber)!important}.knob .val{background:#181b20!important}
+.knob path.v{stroke:var(--amber)}.knob circle{fill:#242930;stroke:#4a515c}
+.check input{accent-color:var(--amber)!important}
+
+/* Paneles que tenían azul marino fijo en cada página → grises neutros */
+.audio-bar,.fact,.osc,.plugin,.scope{background:#181b20!important}
+.check,.choice,.control,.controlGroup,.ctrl,.feedback.info,.knob,.knob .val,.mood,.nav button,.note,.q,.readout,.scenario,.sound,.stat,.timeline .track,.waveopt,details,pre,select,textarea{background:var(--panel)!important}
+.aside,.ctrl select,.line,.mini-timeline,.pill,.presets button,.report{background:var(--panel2)!important}
+.audio-bar,.check,.checkrow,.choice,.control,.controlGroup,.ctrl,.ctrl select,.fact,.feedback.info,.mood,.nav button,.nav button.done,.note,.osc,.pill,.presets button,.q,.readout,.report,.scenario,.scope,.sound,.soundchip,.stat,.tag,.timeline .track,.upload label,details,select,textarea{border-color:var(--stroke)!important}
+.check input{color:var(--amber)!important}
+.choice.selected,.layerNav .selected,.partNav button.sel,.q .options button.selected,.waveopt.sel{background:#2c2519!important;border-color:var(--amber)!important}
+.insight b,.insight strong,.callout b,.callout strong{color:var(--amber)!important}
+/* Variantes de nombres en las misiones 02–04 */
+.brand .logo,header .logo:not(:has(.mark)){background:transparent!important;border:1px solid var(--stroke)!important;color:var(--cyan)!important;box-shadow:none!important;border-radius:6px!important}
+.bar div{background:var(--amber)!important}
+.btn.main,.btn.go,button.main{background:#f1eee8!important;border-color:#f1eee8!important;color:#15181d!important;box-shadow:none!important}
+[aria-current=step]{background:#2c2519!important;border-color:var(--amber)!important}
+.nav button[aria-current=step],.step.active{background:#2c2519!important;border-color:var(--amber)!important;color:var(--text)!important}
+button.primary{background:#f1eee8!important;border-color:#f1eee8!important;color:#15181d!important}
+button.primary:hover{background:#fff!important}
+.choice.selected i{border-color:var(--amber)!important;background:radial-gradient(circle,var(--amber) 40%,transparent 43%)!important}
